@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/palindrome.iml" filepath="$PROJECT_DIR$/palindrome.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PalindromneCheckerApp.iml" filepath="$PROJECT_DIR$/PalindromneCheckerApp.iml" />
     </modules>
   </component>
 </project>
